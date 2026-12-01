@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXUCLinearGaugeWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXUCLinearGaugeWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXUCLinearGauge",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXUCLinearGauge-5.0.0.xcframework.zip",
-			checksum: "04e8b89b65d06ce78fd04998a3769cee404e096c0fd251ce180c6b7c81b56425"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXUCLinearGauge-5.0.4.xcframework.zip",
+			checksum: "507f232629a1f00c4a80cfe19b8a167e0ee20345b2f9dce070a385f3588bc527"
 		)
 	]
 )
